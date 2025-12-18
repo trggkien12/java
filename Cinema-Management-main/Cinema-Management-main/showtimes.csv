@@ -1,0 +1,4 @@
+MovieID,MovieName,RoomID,RoomName,RoomType,Date,Time,Price,VIPPrice
+1,Avengers: Endgame,P01,Phòng 1,IMAX,2025-04-30,10:00,157000,216660
+2,Conan Movie 26,P01,Phòng 1,IMAX,2025-04-29,10:00,100000,138000
+3,Inside Out 2,P02,Phòng 2,Thường,2025-09-29,14:00,80000,92000
